@@ -4,7 +4,8 @@ Aquest projecte s'ha realitzat amb l'objectiu d'entregar una pràctica amb els c
 
 # Membres de l'equip
 
-Carlos Molina [@KRLSMolina](https://twitter.com/KRLSMolina)
+Carlos Molina - [@KRLSMolina](https://twitter.com/KRLSMolina)
+
 Carlos Gómez
 
 # Fitxers del codi font
